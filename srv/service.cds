@@ -3,6 +3,8 @@ using db  from '../db/sechma';
 
 service MyService @(requires: 'authenticated-user'){
 
+  // testing ci/cd pipelines
+
   @odata.draft.enabled:true
   @restrict: [
       { grant: '*', to: 'Admin' },
