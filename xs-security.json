@@ -1,0 +1,55 @@
+{
+  "xsappname": "emp_deploy",
+  "tenant-mode": "dedicated",
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.Admin",
+      "description": "Admin"
+    },
+    {
+      "name": "$XSAPPNAME.ReadOnly",
+      "description": "ReadOnly"
+    },
+    {
+      "name": "$XSAPPNAME.ProjectUser",
+      "description": "ProjectUser"
+    }
+  ],
+  "attributes": [],
+  "role-templates": [
+    {
+      "name": "Admin",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.Admin"
+      ],
+      "attribute-references": []
+    },
+    {
+      "name": "ReadOnly",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.ReadOnly"
+      ],
+      "attribute-references": []
+    },
+    {
+      "name": "ProjectUser",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.ProjectUser"
+      ],
+      "attribute-references": []
+    }
+  ],
+  "authorities": [
+    "$ACCEPT_GRANTED_AUTHORITIES"
+  ],
+  "oauth2-configuration": {
+    "token-validity": 9000,
+    "redirect-uris": [
+      "https://*.cfapps.us10-001.hana.ondemand.com/login/callback"
+    ]
+  },
+  "xsenableasyncservice": "true"
+}
